@@ -1,4 +1,3 @@
-# Object-Avoiding-Car---Arduino-Code
 
 # Object Avoiding Car
 
